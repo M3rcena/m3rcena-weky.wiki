@@ -106,3 +106,4 @@ Every minigame in `@m3rcena/weky` v14.28.0 utilizes Discord's Components V2 cont
 - Media galleries (`MediaGalleryBuilder`) for clean canvas board rendering.
 - Interactive action rows with buttons, select menus, and modals.
 - Zero deprecation warnings on Discord.js v14.
+

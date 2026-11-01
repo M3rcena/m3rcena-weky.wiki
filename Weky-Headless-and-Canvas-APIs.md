@@ -95,3 +95,4 @@ console.log(`Score: ${engine.getScore()}, Over: ${engine.isGameOver()}`);
 // 3. Render raw state to Buffer whenever needed
 const imageBuffer = await engine.renderCanvas("Player1", "https://avatar.url");
 ```
+

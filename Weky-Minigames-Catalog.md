@@ -282,3 +282,4 @@ await new WouldYouRather(weky, {
   context: interaction,
 }).start();
 ```
+

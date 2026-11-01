@@ -1,62 +1,58 @@
-# 🌌 Welcome to the M3rcena Ecosystem Documentation Wiki
+# 🎮 Welcome to the @m3rcena/weky Official Wiki
 
-Welcome to the central documentation hub for the **M3rcena Unified Ecosystem** (`v14.28.0`).
+Welcome to the definitive documentation wiki for **`@m3rcena/weky`** (`v14.28.0`).
 
-The M3rcena ecosystem is a suite of three enterprise-grade TypeScript packages engineered for Discord bots, headless microservices, and real-time web dashboards.
+`@m3rcena/weky` is the blazingly fast, modern minigames and arcade engine for Discord.js v14 bots and web applications. It features 17 fully playable minigames, native Discord Components V2 support, Rust-powered canvas image generation (`@napi-rs/canvas`), intelligent AI opponents, automated tournaments, and decoupled headless engines.
 
 ---
 
-## 📦 The Three Core Packages
+## 🌟 Key Features
 
+* 🎮 **17 Complete Minigames**: From classics like 2048, Snake, and Tic-Tac-Toe to RPG combat, Hangman, and party dilemmas.
+* ⚡ **Discord Components V2 Native**: Built using modern `ContainerBuilder` containers, visual accent borders, and zero deprecations.
+* 🦀 **Rust-Powered Canvas (`@napi-rs/canvas`)**: Renders photorealistic, high-resolution game boards and score cards in under 15ms.
+* 🤖 **Intelligent Minimax AI & RPG Bosses**: Play solo against smart algorithmic computer opponents and multi-phase dungeon bosses.
+* 🏆 **Automated Tournament Engine**: Run 4-player, 8-player, or 16-player tournaments with live rendered bracket posters.
+* 🕹️ **Arcade Hub Launcher**: Centralized interactive menu to browse, customize, and launch all 17 minigames from a single message.
+* 🌐 **Headless & Decoupled**: Run games inside Discord OR headlessly for web dashboards (React, Vue, Next.js) via REST & WebSockets.
+* 🔒 **Zero External Bloat**: Zero database requirements, sub-millisecond execution, and 100% TypeScript type safety.
+
+---
+
+## 🧭 Wiki Table of Contents
+
+### 1. Getting Started
+* **[Installation & Setup](Installation-and-Setup)** — Package installation, Node `>= 22` requirements, and Discord client intents.
+* **[Weky Overview & Core Manager](Weky-Overview)** — `WekyManager` initialization, Components V2, `ContextAdapter`, and lifecycle events.
+
+### 2. Games & Arcade Features
+* **[All 17 Minigames Catalog](Weky-Minigames-Catalog)** — Exhaustive guide, options tables, and examples for every minigame.
+* **[Next-Gen Arcade Suite](Weky-Arcade-Suite)** — Arcade Hub, Tournaments & Brackets, AI Opponents & Bosses, Soundboard, ELO Leaderboards, and Gamer Share Cards.
+* **[Headless Engine & Canvas Card APIs](Weky-Headless-and-Canvas-APIs)** — Headless game engines, REST endpoints (`/api/weky/games`), and on-demand canvas card generator (`/api/weky/cards/render`).
+* **[Connecting to Dashboard Bridge](Connecting-to-Dashboard-Bridge)** — How to bridge `@m3rcena/weky` with web dashboards for live crossplay.
+
+---
+
+## 🚀 Quick Example
+
+```typescript
+import { Client, GatewayIntentBits } from "discord.js";
+import { WekyManager, Game2048 } from "@m3rcena/weky";
+
+const client = new Client({
+  intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMessages],
+});
+
+export const weky = new WekyManager(client, {
+  embedColor: "#5865F2",
+  defaultTimeout: 120_000,
+});
+
+client.on("interactionCreate", async (interaction) => {
+  if (interaction.isChatInputCommand() && interaction.commandName === "play2048") {
+    await new Game2048(weky, { context: interaction }).start();
+  }
+});
+
+client.login(process.env.DISCORD_TOKEN);
 ```
-                         ┌───────────────────────────────────────────────┐
-                         │               @m3rcena/bridge                 │
-                         │   Universal Cross-Platform Gateway & Routers  │
-                         └───────▲───────────────────────────────▲───────┘
-                                 │                               │
-                ┌────────────────┴──────────────┐ ┌──────────────┴──────────────┐
-                │        @m3rcena/weky          │ │         @m3rcena/eco        │
-                │ 17 Minigames & Arcade Engine  │ │  Real Economy & Banking     │
-                └───────────────────────────────┘ └─────────────────────────────┘
-```
-
-| Package | Version | Description | Quick Link |
-| :--- | :---: | :--- | :--- |
-| **`@m3rcena/weky`** | `14.28.0` | 17 multiplayer/solo Discord minigames, Components V2 native, Rust-powered canvas renderers (`@napi-rs/canvas`), Minimax AI, automated tournaments, and headless engines. | [Read Weky Docs](Weky-Overview) |
-| **`@m3rcena/eco`** | `14.28.0` | Comprehensive economy engine: upgradeable bank vaults (6 tiers), daily compound interest, FICO credit scores (300–850), loans & debt, municipal utility bills, progressive wealth taxes (2%–8%), stocks, casino, heists, and pets. | [Read Eco Docs](Eco-Overview) |
-| **`@m3rcena/bridge`** | `14.28.0` | Decoupled headless gateway providing dynamic HTTP REST routers (`/api/weky`, `/api/eco`), WebSocket state sync, presence tracking, and synchronized browser audio cues. | [Read Bridge Docs](Bridge-Architecture-and-Routers) |
-
----
-
-## 🚀 Key Architectural Highlights
-
-1. **Version Parity (`14.28.0`)**: All three packages share the same version number matching Discord.js v14 releases, ensuring zero peer-dependency conflicts and instant feature compatibility.
-2. **Components V2 Native**: Fully built using Discord's modern component architecture (`ContainerBuilder`, `MediaGalleryBuilder`, `MessageFlags.IsComponentsV2`).
-3. **Decoupled Headless Design**: Game rules and economic calculations run independently of Discord messages. Developers can render their own custom HTML, CSS, React, or 3D visuals on a web dashboard while the Bridge manages turns, states, and transactions.
-4. **On-Demand Visual Cards**: Integrated Rust canvas (`@napi-rs/canvas`) renders cards for minigames, financial passports, debit cards, and candlestick market charts in memory in under 15ms.
-5. **Node.js LTS Support**: Strict compatibility with modern Node.js versions (`>= 22.0.0` - LTS 22, 24, 26).
-
----
-
-## 🧭 Navigation Matrix
-
-### 🎮 [@m3rcena/weky](Weky-Overview)
-* [Overview & Architecture](Weky-Overview)
-* [All 17 Minigames Catalog](Weky-Minigames-Catalog)
-* [Next-Gen Arcade Suite](Weky-Arcade-Suite) (Arcade Hub, Tournaments, AI & RPG Bosses, Soundboard, ELO Leaderboards, Gamer Cards)
-* [Headless Engine & Canvas Card APIs](Weky-Headless-and-Canvas-APIs)
-
-### 🪙 [@m3rcena/eco](Eco-Overview)
-* [Overview & Architecture](Eco-Overview)
-* [Real Economy: Bank Vaults, Loans, Bills & Taxes](Eco-Real-Economy)
-* [Careers, Job Shifts, Shop & Passive Businesses](Eco-Careers-Shop-and-Businesses)
-* [Casino Suite (Blackjack, Coinflip, Slots, Crash, Roulette, Dice)](Eco-Casino-and-Gambling)
-* [Stock Exchange, Multiplayer Heists & Companion Pets](Eco-Stocks-Heists-and-Pets)
-
-### 🌐 [@m3rcena/bridge](Bridge-Architecture-and-Routers)
-* [Universal Bridge Architecture & Dynamic Package Routers](Bridge-Architecture-and-Routers)
-* [REST Endpoints & WebSocket Protocol](Bridge-REST-and-WebSocket-API)
-* [Client SDK for Web Dashboards (React, Vue, Vanilla)](Bridge-Client-SDK)
-
-### 🛠️ Developer Testing
-* [Test Bot & Live Interactive Dashboard](Test-Bot-and-Dashboard)
