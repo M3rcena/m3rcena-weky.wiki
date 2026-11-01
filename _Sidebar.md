@@ -9,6 +9,12 @@
 * **[All 17 Minigames Catalog](Weky-Minigames-Catalog)**
 * **[Next-Gen Arcade Suite](Weky-Arcade-Suite)**
 * **[Headless & Canvas APIs](Weky-Headless-and-Canvas-APIs)**
+
+---
+
+### 💾 Storage & Integrations
+* **[Database & Storage Handlers](Database-and-Storage)**
+* **[Weky <-> Economy Connector](Economy-Connector)**
 * **[Connecting to Dashboard Bridge](Connecting-to-Dashboard-Bridge)**
 
 ---
@@ -31,3 +37,9 @@
 * [Shuffle Guess](Weky-Minigames-Catalog#15-shuffle-guess-shuffleguess--createshuffleguess)
 * [Will You Press The Button?](Weky-Minigames-Catalog#16-will-you-press-the-button-willyoupressthebutton--createwillyoupressthebutton)
 * [Would You Rather?](Weky-Minigames-Catalog#17-would-you-rather-wouldyourather--createwouldyourather)
+
+---
+
+### 🌐 Ecosystem Packages
+* **[@m3rcena/eco (Ultimate Economy Engine)](https://github.com/M3rcena/m3rcena-eco/wiki)**
+* **[@m3rcena/bridge (Universal State Gateway)](https://github.com/M3rcena/m3rcena-bridge/wiki)**

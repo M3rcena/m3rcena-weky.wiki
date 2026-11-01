@@ -29,6 +29,9 @@ Welcome to the definitive documentation wiki for **`@m3rcena/weky`** (`v14.28.0`
 * **[All 17 Minigames Catalog](Weky-Minigames-Catalog)** — Exhaustive guide, options tables, and examples for every minigame.
 * **[Next-Gen Arcade Suite](Weky-Arcade-Suite)** — Arcade Hub, Tournaments & Brackets, AI Opponents & Bosses, Soundboard, ELO Leaderboards, and Gamer Share Cards.
 * **[Headless Engine & Canvas Card APIs](Weky-Headless-and-Canvas-APIs)** — Headless game engines, REST endpoints (`/api/weky/games`), and on-demand canvas card generator (`/api/weky/cards/render`).
+### 3. Storage & Ecosystem Integrations
+* **[Database & Storage Handlers](Database-and-Storage)** — Zero-dependency native SQLite (`node:sqlite`), Prisma ORM auto-migration, JSON files, and custom storage adapters.
+* **[Weky <-> Economy Connector](Economy-Connector)** — Automated win payouts, loss penalties, solo score multipliers, win streak bonuses, PvP wager bets, and tournament prize pools with `@m3rcena/eco`.
 * **[Connecting to Dashboard Bridge](Connecting-to-Dashboard-Bridge)** — How to bridge `@m3rcena/weky` with web dashboards for live crossplay.
 
 ---
