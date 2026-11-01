@@ -39,11 +39,14 @@ import { M3rcenaBridge } from "@m3rcena/bridge";
 
 const bridge = new M3rcenaBridge();
 
-// Initialize Weky with bridge connection
+// Pattern A: Initialize Weky with bridge connection in constructor
 export const weky = new WekyManager(client, {
   bridge,
   embedColor: "#5865F2",
 });
+
+// Pattern B: Or mount directly via fluent bridge.use()
+// bridge.use(weky);
 ```
 
 When connected:
