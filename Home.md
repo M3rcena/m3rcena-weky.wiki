@@ -1,6 +1,6 @@
 # 🎮 Welcome to the @m3rcena/weky Official Wiki
 
-Welcome to the definitive documentation wiki for **`@m3rcena/weky`** (`v14.28.0`).
+Welcome to the definitive documentation wiki for **`@m3rcena/weky`** (`v14.28.1`).
 
 `@m3rcena/weky` is the blazingly fast, modern minigames and arcade engine for Discord.js v14 bots and web applications. It features 17 fully playable minigames, native Discord Components V2 support, Rust-powered canvas image generation (`@napi-rs/canvas`), intelligent AI opponents, automated tournaments, and decoupled headless engines.
 

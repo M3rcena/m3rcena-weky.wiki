@@ -1,6 +1,6 @@
 # 🎮 @m3rcena/weky Overview & Core Architecture
 
-**`@m3rcena/weky`** (v14.28.0) is the modern minigames and arcade engine for Discord.js v14 bots and web applications.
+**`@m3rcena/weky`** (v14.28.1) is the modern minigames and arcade engine for Discord.js v14 bots and web applications.
 
 ---
 
@@ -99,7 +99,7 @@ client.on("messageCreate", async (message) => {
 
 ## 🎨 Discord Components V2 Integration
 
-Every minigame in `@m3rcena/weky` v14.28.0 utilizes Discord's Components V2 containers (`ContainerBuilder` with type `17` and `MessageFlags.IsComponentsV2`).
+Every minigame in `@m3rcena/weky` v14.28.1 utilizes Discord's Components V2 containers (`ContainerBuilder` with type `17` and `MessageFlags.IsComponentsV2`).
 
 ### Key Benefits:
 - Visual accent borders matching your bot's color scheme.

@@ -1,6 +1,6 @@
-# 🕹️ @m3rcena/weky Next-Gen Arcade Suite (v14.28.0)
+# 🕹️ @m3rcena/weky Next-Gen Arcade Suite (v14.28.1)
 
-Version `14.28.0` of `@m3rcena/weky` introduces the **Arcade Suite**, a complete ecosystem designed for competitive gaming, server tournaments, and audio feedback.
+Version `14.28.1` of `@m3rcena/weky` introduces the **Arcade Suite**, a complete ecosystem designed for competitive gaming, server tournaments, and audio feedback.
 
 ---
 

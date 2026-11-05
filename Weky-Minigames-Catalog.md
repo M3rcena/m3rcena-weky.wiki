@@ -1,6 +1,6 @@
 # 🎮 @m3rcena/weky Minigames Catalog (All 17 Minigames)
 
-This document provides a reference for all 17 minigames available in `@m3rcena/weky` v14.28.0. Every minigame can be started either with classes (e.g. `new Snake(weky, options).start()`) or factory functions (e.g. `createSnake(weky, options)`).
+This document provides a reference for all 17 minigames available in `@m3rcena/weky` v14.28.1. Every minigame can be started either with classes (e.g. `new Snake(weky, options).start()`) or factory functions (e.g. `createSnake(weky, options)`).
 
 ---
 
